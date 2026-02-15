@@ -11,10 +11,10 @@ interface StableLetterProps {
 
 const PARAGRAPHS = [
   "Hì chào bé ^^",
-  "Anh đã chuẩn bị một bất ngờ nhỏ cho em, hy vọng sẽ làm em vui như cách em đã làm cho anh mỗi ngày.",
-  "Mình đã quen nhau từ rất lâu r, nhưng trong 1 tháng qua (và cả quãng thời gian trước đó) mỗi lúc bên em đều khiến anh cảm thấy rất là may mắn khi được bên em.",
+  "Anh đã chuẩn bị một bất ngờ nhỏ cho em, hi vọng sẽ làm em vui như cách em đã làm cho anh mỗi ngày :)",
+  "Mình đã quen nhau từ rất lâu r, nhưng trong 1 tháng qua (và cả quãng thời gian trước đó) mỗi lúc bên em đều khiến anh cảm thấy rất là may mắn khi được bên em 🥹",
   "Anh yêu cách em quan tâm đến mọi người xung quanh, cách em quá giỏi trong tất cả những thứ em làm và khiến cho mọi người xung quanh em cảm thấy được healing. Anh rất tự hào khi được gọi em là bạn gái của anh, và anh cũng rất vui khi được làm bạn trai của em 🥰",
-  "Hi vọng em sẽ thích bó hoa anh tặng em ^^ Dù có hơi muộn ngày tí, anh vẫn mong em sẽ cảm nhận được tình yêu của anh nhân ngày Valentine. Em là người quan trọng nhất với anh, và anh sẽ tiếp tục luôn yêu thương em để em có được sự hạnh phúc và yên bình bên anh :)",
+  "Hi vọng em sẽ thích bó hoa anh tặng em ^^ Dù có hơi muộn ngày tí, anh vẫn mong em sẽ cảm nhận được tình yêu của anh nhân ngày Valentine. Em là người quan trọng nhất với anh, và anh sẽ tiếp tục luôn yêu thương em để em có được sự hạnh phúc và yên bình bên anh 🫶",
   "Yêu em vô cùng nhiều,",
   "Khoai thúi của em"
 ];

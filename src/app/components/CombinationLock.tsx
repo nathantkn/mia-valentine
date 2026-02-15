@@ -80,7 +80,7 @@ const CombinationLock = ({ correctCode, onUnlock }: CombinationLockProps) => {
           For Mia 💌
         </h2>
         <p className="font-inter text-rose-800/80 text-sm font-medium tracking-wide">
-          Unlock Me ;)
+          Unlock me for a surprise ;)
         </p>
       </div>
 
@@ -149,7 +149,7 @@ const CombinationLock = ({ correctCode, onUnlock }: CombinationLockProps) => {
             <div className="relative z-20 flex flex-col items-center w-full pb-22">
                 {/* Text on Lock */}
                 <h3 className="font-playfair italic text-rose-800 text-xl md:text-2xl mb-6 drop-shadow-sm opacity-90">
-                    The Day We Got Together
+                    Hint: Our Day
                 </h3>
 
                 {/* Digits */}
